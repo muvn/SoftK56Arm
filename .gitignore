@@ -1,0 +1,7 @@
+refs/
+build/
+*.o
+*.ko
+*.pyc
+__pycache__/
+.DS_Store
